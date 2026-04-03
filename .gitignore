@@ -1,0 +1,29 @@
+# Data (cached by HuggingFace, not needed in repo)
+data/
+.cache/
+
+# Model checkpoints (too large, reproducible from notebook)
+models/
+*.bin
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Build scripts (temporary)
+_build_*.py
